@@ -1,0 +1,14 @@
+# Arquivos gerados pelo Python.
+__pycache__/
+*.pyc
+
+# Executáveis e arquivos de compilação: o .exe vai só na seção Releases do GitHub.
+*.exe
+build/
+dist/
+*.spec
+
+# Arquivos de teste: textos e ePubs nunca vão para o repositório.
+*.txt
+!requirements.txt
+*.epub

@@ -1,0 +1,3 @@
+# Versões com que o geraepub foi testado.
+EbookLib==0.19
+chardet==5.2.0
